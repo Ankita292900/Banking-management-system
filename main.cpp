@@ -330,8 +330,7 @@ void intro() {
     cout << "\n\n\n\t  BANK";
     cout << "\n\n\tMANAGEMENT";
     cout << "\n\n\t  SYSTEM";
-    cout << "\n\n\n\nMADE BY : ANTIGRAVITY AI";
-    cout << "\n\nUNIVERSITY : GOOGLE DEEPMIND";
+    cout << "\n\nUNIVERSITY : chandigarh university";
     cout << "\n\nPress Enter to continue...";
     cin.get();
 }
